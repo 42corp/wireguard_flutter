@@ -1,6 +1,6 @@
 The user likes the state of the code.
 
-There are 2 uncommitted changes.
+There are 0 uncommitted changes.
 The current branch is 42code/stuttgart.
 The target branch is main.
 
